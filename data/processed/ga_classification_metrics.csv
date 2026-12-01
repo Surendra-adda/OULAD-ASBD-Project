@@ -1,0 +1,2 @@
+algorithm,accuracy,macro_precision,macro_recall,macro_f1
+Genetic Algorithm,0.5027359781121751,0.43610984179002243,0.43271316635317536,0.4325295869556832

@@ -1,16 +1,128 @@
+# ============================================================
+# Python cache
+# ============================================================
+
 __pycache__/
 *.py[cod]
+*.pyc
+*.pyo
+
+
+# ============================================================
+# Virtual environments
+# ============================================================
+
 .venv/
 venv/
 env/
+.venv-pyspark/
+
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+
 .env
-.ipynb_checkpoints/
+.env.*
+.streamlit/secrets.toml
+
+
+# ============================================================
+# IDE / editor files
+# ============================================================
+
 .vscode/
+.idea/
+
+
+# ============================================================
+# Jupyter
+# ============================================================
+
+.ipynb_checkpoints/
+
+
+# ============================================================
+# Operating-system files
+# ============================================================
+
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Original OULAD raw data — obtain separately
+
+# ============================================================
+# Logs / temporary files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+~$*
+
+
+# ============================================================
+# Original OULAD raw dataset
+#
+# Raw source files are excluded from GitHub.
+# Download OULAD separately when reproducing preprocessing.
+# ============================================================
+
 data/raw/
 
-# Temporary files
-*.log
+
+# ============================================================
+# Spark / Hadoop temporary output
+# ============================================================
+
+spark-warehouse/
+metastore_db/
+derby.log
+
+_SUCCESS
+.part-*
+part-*.crc
+*.crc
+
+
+# ============================================================
+# Local/generated intermediate files not needed by dashboard
+# ============================================================
+
+data/processed/dic_transactions/
+data/processed/dic_transactions.csv
+
+data/processed/dbscan_student_clusters.csv
+data/processed/ga_predictions.csv
+data/processed/kmeans_student_clusters.csv
+
+
+# ============================================================
+# Old/incomplete DIC output
+#
+# Final project reports the validated DIC experiment instead.
+# ============================================================
+
+data/processed/dic_frequent_itemsets.csv
+
+
+# ============================================================
+# Large intermediate mining outputs
+#
+# Dashboard uses summarized result files instead.
+# ============================================================
+
+outputs/activity_transactions.jsonl
+outputs/apriori_itemsets.csv
+outputs/fpgrowth_itemsets.csv
+outputs/outcome_association_rules.csv
+outputs/classification_test_predictions.csv
+
+
+# ============================================================
+# Generated figures
+#
+# Dashboard recreates visualizations interactively using Plotly.
+# ============================================================
+
+outputs/*.png
